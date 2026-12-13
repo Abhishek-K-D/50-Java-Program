@@ -14,7 +14,8 @@ public class FirstNonRepeatingCharacter {
                     count++;
             }
 
-            if (count == 1)
+            if (count == 1) 
+                // return String.valueOf(s.charAt(i));
                 return i;
         }
 
