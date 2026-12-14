@@ -10,7 +10,7 @@ public class longestConsecutiveSequence {
         for(int num : arr){
             set.add(num);
         }
-        for(int num : arr){
+        for(int num : set){
             if(!set.contains(num - 1)){
                 int current = num;
                 int count = 1;
