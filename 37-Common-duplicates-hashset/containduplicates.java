@@ -1,6 +1,4 @@
 import java.util.HashSet;
-import java.util.Scanner;
-
 /**
  * commonduplicates
  */
@@ -16,11 +14,9 @@ public class containduplicates {
         return false;
     }
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
         int[] arr = {1, 2, 3, 1};
         containduplicates c = new containduplicates();
         System.out.println(c.containduplicateshashset(arr));
-        sc.close();
     }
     
 }
